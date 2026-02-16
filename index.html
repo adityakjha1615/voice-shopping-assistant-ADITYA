@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice Shopping Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1041/1041883.png">
+
+</head>
+<body>
+
+<main class="container">
+
+<header>
+  <h1>🎤 Voice Shopping Assistant</h1>
+  <button id="darkToggle">🌙 Dark Mode</button>
+</header>
+
+<section class="voice-section">
+  <button id="start-btn">Start Listening</button>
+  <button id="clearVoice">Clear</button>
+
+  <p id="command-text">Say something...</p>
+  <p id="response"></p>
+
+  <h3>Command History</h3>
+  <ul id="history"></ul>
+</section>
+
+<section>
+  <h2>🛍 Products</h2>
+  <div id="products" class="grid"></div>
+</section>
+
+<section>
+  <h2>⭐ Recommended</h2>
+  <div id="recommendations" class="grid"></div>
+</section>
+
+<section class="cart">
+  <h2>🛒 Cart</h2>
+  <ul id="cart-items"></ul>
+  <p>Total: ₹<span id="total">0</span></p>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+
+</html>

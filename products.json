@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "electronics",
+    "price": 2999,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1518441902117-bb2a8b1c3b7b?w=400&auto=format"
+  },
+  {
+    "id": 2,
+    "name": "Running Shoes",
+    "category": "fashion",
+    "price": 3499,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&auto=format"
+  },
+  {
+    "id": 3,
+    "name": "Smartphone",
+    "category": "electronics",
+    "price": 19999,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&auto=format"
+  },
+  {
+    "id": 4,
+    "name": "Laptop",
+    "category": "electronics",
+    "price": 54999,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&auto=format"
+  },
+  {
+    "id": 5,
+    "name": "Backpack",
+    "category": "fashion",
+    "price": 1999,
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&auto=format"
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "category": "electronics",
+    "price": 2499,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=400&auto=format"
+  },
+  {
+    "id": 7,
+    "name": "Smart Watch",
+    "category": "electronics",
+    "price": 5999,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1516574187841-5b1f3f1e0e0d?w=400&auto=format"
+  },
+  {
+    "id": 8,
+    "name": "Casual T-Shirt",
+    "category": "fashion",
+    "price": 999,
+    "rating": 4.0,
+    "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?w=400&auto=format"
+  },
+  {
+    "id": 9,
+    "name": "Gaming Mouse",
+    "category": "electronics",
+    "price": 1499,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1587202372775-a9c6c4b0d8df?w=400&auto=format"
+  },
+  {
+    "id": 10,
+    "name": "Leather Wallet",
+    "category": "fashion",
+    "price": 799,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?w=400&auto=format"
+  }
+]
